@@ -171,6 +171,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Claude Code Chat](https://github.com/andrepimenta/claude-code-chat#readme) -  Beautiful native chat interface for Claude Code within VS Code with conversation history and MCP support.
 - [Claude Code Theme](https://github.com/ashwingopalsamy/claude-code-theme) -  Claude-inspired VS Code theme pack with dark/light/high-contrast and brand variants, semantic token tuning, and ANSI-optimized terminal colors.
 - [Claude VSCode Theme](https://marketplace.visualstudio.com/items?itemName=AlvinUnreal.claude-vscode-theme) -  Thoughtful dark theme collection with classic and italic variants. Inspired by Claude AI with carefully balanced contrast and warm syntax colors.
+- [Claude Code Usage](https://github.com/ClaudeCodeUsage/ClaudeCodeUsage) - Local-first VS Code and Open VSX extension (Cursor, Windsurf, Antigravity) that tracks Claude Code, OpenAI Codex, and Antigravity token usage, cache efficiency, and 5-hour/weekly quota limits in the status bar and dashboard.
 
 ### 🌐 Browser Extensions
 
