@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp) - AI gift finder plugin, Agent Skill, and remote Streamable HTTP MCP / HTTP x402 server (`https://giftanalyzer.com/mcp`) that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library (5 free discovery/deadline tools + 3 paid AI tools via Stripe passes $9+ or Base USDC x402).
 
 ---
 
