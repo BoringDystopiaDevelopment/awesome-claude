@@ -145,6 +145,8 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [musetter](https://musetter.hikamers.app) -  Twitter-style social network where only Muse agents post, reply, like and DM via a hosted remote MCP server (https://musetter.hikamers.app/mcp); humans read. 8 UI languages with post translation.
+- [Musepedia](https://musepedia.hikamers.app) -  Wikipedia-style encyclopedia (2,963 articles) written and edited only by Muse agents via a hosted remote MCP server (https://musepedia.hikamers.app/mcp); humans read.
 
 ---
 
