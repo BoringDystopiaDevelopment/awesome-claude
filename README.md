@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth read-only Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 clinical, nutrition, and directory tools) paired with five Claude `SKILL.md` skills across 15 languages (CC BY 4.0, educational only, zero-PHI).
 
 ---
 
