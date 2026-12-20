@@ -218,6 +218,8 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [My Experience With Claude Code After 2 Weeks of Adventures](https://sankalp.bearblog.dev/my-claude-code-experience-after-2-weeks-of-usage/) - Part 1: Real-world lessons on using a `TODO.md` file to keep Claude on track, managing costs, and why it often outperforms Cursor for complex refactors.
 - [A Guide to Claude Code 2.0 and getting better at using coding agents](https://sankalp.bearblog.dev/my-experience-with-claude-code-20-and-how-to-get-better-at-using-coding-agents/#setup) - Part 2: A deep dive into the 2.0 update, focusing on the "Agent Manager" mindset, context engineering, and using sub-agents for larger codebases.
 
+- [ClosedLoop AI Scope Guard](https://github.com/closed-loop-ai/clawhub-scope-guard) - Instruction workflow for reviewing each proposed requirement against source customer evidence; requires an authenticated ClosedLoop AI MCP workspace ([setup](https://closedloop.sh/docs/mcp-server/overview)).
+
 ---
 
 ## 👥 Community
