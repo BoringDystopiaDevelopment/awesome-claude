@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) -  Read-only zero-key MIT MCP server (`npx -y bullmodel-mcp`) for comparing live LLM token pricing across 220+ models, simulating `$1` budgets, and generating Claude Code configs.
 
 ---
 
