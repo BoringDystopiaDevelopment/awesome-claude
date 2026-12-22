@@ -14,6 +14,7 @@ AI assistant by Anthropic for complex reasoning, code generation, and analysis t
 - [⭐ Community Curated Lists](#-community-curated-lists)
 - [🧩 Extensions & Integrations](#-extensions--integrations)
 - [💻 Applications](#-applications)
+- [Gateways & API Proxies](#gateways--api-proxies)
 - [📚 Educational Resources](#-educational-resources)
 - [👥 Community](#-community)
 
@@ -185,6 +186,12 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 
 - [Claude Desktop](https://claude.ai/download) -  Official Claude desktop app for macOS and Windows. Includes a dedicated **Code** tab (GUI for Claude Code) and **Cowork** for non-technical users.
 - [Claude Desktop Debian](https://github.com/aaddrick/claude-desktop-debian#readme) -  Unofficial Claude desktop app for Debian/Linux.
+
+---
+
+## Gateways & API Proxies
+
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 
 ---
 
