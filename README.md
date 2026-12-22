@@ -186,6 +186,10 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Claude Desktop](https://claude.ai/download) -  Official Claude desktop app for macOS and Windows. Includes a dedicated **Code** tab (GUI for Claude Code) and **Cowork** for non-technical users.
 - [Claude Desktop Debian](https://github.com/aaddrick/claude-desktop-debian#readme) -  Unofficial Claude desktop app for Debian/Linux.
 
+### ⌨️ Command Line Tools
+
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver#readme) -  Local, zero-dependency Rust CLI that compresses prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes chats, and tracks Claude usage budgets offline, with no network or API key. Install with `cargo install claude-limit-saver` (binary `clsaver`).
+
 ---
 
 ## 📚 Educational Resources
