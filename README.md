@@ -185,6 +185,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 
 - [Claude Desktop](https://claude.ai/download) -  Official Claude desktop app for macOS and Windows. Includes a dedicated **Code** tab (GUI for Claude Code) and **Cowork** for non-technical users.
 - [Claude Desktop Debian](https://github.com/aaddrick/claude-desktop-debian#readme) -  Unofficial Claude desktop app for Debian/Linux.
+- [ccdeck](https://github.com/BarganConstantin/ccdeck) - Local desktop dashboard for Claude Code and Codex CLI sessions with live tool activity, integrated terminals, and usage and quota tracking.
 
 ---
 
