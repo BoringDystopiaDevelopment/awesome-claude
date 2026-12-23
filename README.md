@@ -141,6 +141,7 @@ Terminal-first agentic coding tool (CLI), with VS Code/JetBrains IDE integration
 
 Open standard (Linux Foundation) for connecting Claude to tools, repos, databases, tickets, and more. Supports one-click desktop extensions (`.mcpb` files).
 
+- **[A1 Lane](https://a1lane.ai/mcp)** - Official hosted remote MCP server (`https://a1lane.ai/mcp/v1`, OAuth 2.1 + PKCE) for scheduling and publishing across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts ([docs](https://docs.a1lane.ai/mcp/overview)).
 - [MCP official site](https://modelcontextprotocol.io/) -  Spec, SDKs, and quickstart.
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
