@@ -185,6 +185,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 
 - [Claude Desktop](https://claude.ai/download) -  Official Claude desktop app for macOS and Windows. Includes a dedicated **Code** tab (GUI for Claude Code) and **Cowork** for non-technical users.
 - [Claude Desktop Debian](https://github.com/aaddrick/claude-desktop-debian#readme) -  Unofficial Claude desktop app for Debian/Linux.
+- [claude-kk](https://github.com/kk43994/claude-kk) - Desktop client (Xiaohei) by CLAUDECLUB for one-click Claude Code environment setup, install, sign in, and start building (https://claude.kk666.best).
 
 ---
 
