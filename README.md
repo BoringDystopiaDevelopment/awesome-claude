@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [claude-motion-mcp-starter](https://github.com/tengbot/claude-motion-mcp-starter) - MIT starter configs (Claude Desktop, Claude Code, Cursor), storyboard JSON templates, and a read-only probe for a zero-auth remote MCP endpoint (60fps HTML motion snippets, storyboards, and free preview keyframes).
 
 ---
 
