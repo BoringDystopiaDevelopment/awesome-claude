@@ -145,6 +145,7 @@ Open standard (Linux Foundation) for connecting Claude to tools, repos, database
 - [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol) -  Official Anthropic course: build MCP servers and clients from scratch in Python.
 - [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) -  Sampling, notifications, transports.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers#readme) -  Curated community list of MCP servers.
+- [aivd.ai Remote MCP Server](https://aivd.ai/pricing.md) - Free, read-only Streamable HTTP MCP server (`https://aivd.ai/api/mcp`) for comparing 60+ live AI video models (Seedance 2.6, Kling 4.5, Veo 3.1, Wan 3.0) and estimating exact per-clip credit/USD costs.
 
 ---
 
